@@ -1,6 +1,6 @@
 # AI Trading Harness
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 自本次变更起，本项目的原创内容采用 [MITNC-1.0](LICENSE)（MIT + No Claude）许可。此前按 MIT 授予的权利仍然有效。第三方内容沿用各自的许可条款。
 
